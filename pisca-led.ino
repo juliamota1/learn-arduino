@@ -7,8 +7,8 @@ void setup()
 void loop()
 {
 	digitalWrite(ledvermelho,HIGH);
-  delay(1000);
-  digitalWrite(ledvermelho,LOW);
-  delay(1000);
+	delay(1000);
+	digitalWrite(ledvermelho,LOW);
+	delay(1000);
   
 }
